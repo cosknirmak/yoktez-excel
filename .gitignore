@@ -1,0 +1,20 @@
+# Toplanan veri dosyalari (REPOYA EKLENMEZ — telif/kullanim kosullari)
+*.json
+*.xlsx
+*.xls
+*.csv
+*.html
+*.mhtml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Isletim sistemi / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
